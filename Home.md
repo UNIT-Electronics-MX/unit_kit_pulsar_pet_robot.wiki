@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="./assets/Views/Isometric.png" alt="UNIT Pulsar Pet Robot" width="480">
+  <img src="./assets/Views/Isometric.png" alt="UNIT Pulsar Pet Robot" width="300">
 </div>
 
 # UNIT Pulsar Pet Robot
