@@ -13,7 +13,7 @@
 
 </div>
 
----
+<div align="center">
 
 ## About the Project
 
@@ -23,6 +23,10 @@ It is intended both for **beginners** learning robotics and **advanced makers** 
 
 Powered by the **ESP32-C6** and the **UNIT Electronics DevLab ecosystem**, the platform supports development using:
 
+</div>
+
+<table align="center"><tr><td>
+
 | Software | Connectivity | Protocols |
 | :---: | :---: | :---: |
 | Arduino IDE | WiFi 6 | I2C |
@@ -30,40 +34,61 @@ Powered by the **ESP32-C6** and the **UNIT Electronics DevLab ecosystem**, the p
 | MicroPython | Zigbee / Thread | UART |
 | ESP-IDF | Matter | MQTT |
 
----
-
-## Highlights
-
-- **Quadruped design** — 12 SG90 servos for natural motion
-- **Modular hardware** — easy to upgrade or repair
-- **Low cost** — built with widely available parts
-- **Open source** — hardware, firmware, and documentation
-- **3D printable** — manufacturable at home
-- **OLED interface** — integrated visual feedback
-- **QWIIC ecosystem** — simplified wiring
-
----
-
-## Gallery
+</td></tr></table>
 
 <div align="center">
 
-<img src="./assets/Views/Isometric.png" alt="Isometric" width="260">
-<img src="./assets/Views/Front.png" alt="Front" width="260">
-<img src="./assets/Views/Top.png" alt="Top" width="260">
+## Highlights
 
 </div>
 
----
+<table align="center"><tr><td>
+
+| Feature | Description |
+| :---: | :---: |
+| Quadruped design | 12 SG90 servos for natural motion |
+| Modular hardware | Easy to upgrade or repair |
+| Low cost | Built with widely available parts |
+| Open source | Hardware, firmware, and documentation |
+| 3D printable | Manufacturable at home |
+| OLED interface | Integrated visual feedback |
+| QWIIC ecosystem | Simplified wiring |
+
+</td></tr></table>
+
+<div align="center">
+
+## Gallery
+
+<table align="center"><tr>
+<td align="center"><img src="./assets/Views/Isometric.png" alt="Isometric" width="260" height="260"></td>
+<td align="center"><img src="./assets/Views/Front.png" alt="Front" width="260" height="260"></td>
+<td align="center"><img src="./assets/Views/Top.png" alt="Top" width="260" height="260"></td>
+</tr>
+<tr>
+<td align="center"><b>Isometric</b></td>
+<td align="center"><b>Front</b></td>
+<td align="center"><b>Top</b></td>
+</tr></table>
+
+</div>
+
+<div align="center">
 
 ## Table of Contents
 
-1. [Getting Started](1.-Getting-Started) — overview, features, build time and prerequisites
-2. [Components](2.-Components) — bill of materials, mechanical and 3D printed parts
-3. [How to Build It](3.-How-to-Build-It) — printing settings and step-by-step assembly
-4. Recommendations — best practices and troubleshooting
+</div>
 
----
+<table align="center"><tr><td>
+
+| # | Page | Description |
+| :---: | :---: | :---: |
+| 1 | [Getting Started](1.-Getting-Started) | Overview, features, build time and prerequisites |
+| 2 | [Components](2.-Components) | Bill of materials, mechanical and 3D printed parts |
+| 3 | [How to Build It](3.-How-to-Build-It) | Printing settings and step-by-step assembly |
+| 4 | Recommendations | Best practices and troubleshooting |
+
+</td></tr></table>
 
 <div align="center">
 
