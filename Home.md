@@ -25,14 +25,6 @@ Powered by the **ESP32-C6** and the **UNIT Electronics DevLab ecosystem**, the p
 
 <table align="center"><tr><td>
 
-| Software | Connectivity | Protocols |
-| :---: | :---: | :---: |
-| Arduino IDE | WiFi 6 | I2C |
-| PlatformIO | Bluetooth 5 | SPI |
-| MicroPython | Zigbee / Thread | UART |
-| ESP-IDF | Matter | MQTT |
-
-</td></tr></table>
 
 ## Highlights
 
