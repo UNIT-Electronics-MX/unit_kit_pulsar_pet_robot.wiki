@@ -17,11 +17,13 @@
 
 ## About the Project
 
-The **UNIT Pulsar Pet Robot** is an open-source quadruped robot designed to be **accessible**, **modular**, and **easy to assemble** using 3D-printed parts and commercially available electronic components.
+The **UNIT Pulsar Pet Robot** is an open-source quadruped robot designed as a **desktop companion toy** with basic interactive functions. It is **accessible**, **modular**, and **easy to assemble** using 3D-printed parts and commercially available electronic components.
 
-It is intended both for **beginners** learning robotics and **advanced makers** looking for a flexible platform for experimentation with control systems, AI, computer vision, and automation.
+It is intended for **beginners** and **makers** learning robotics, embedded programming, and 3D printing through a fun and approachable platform.
 
 Powered by the **ESP32-C6** and the **UNIT Electronics DevLab ecosystem**, the platform supports development using:
+
+<table align="center"><tr><td>
 
 | Software | Connectivity | Protocols |
 | :---: | :---: | :---: |
@@ -30,7 +32,11 @@ Powered by the **ESP32-C6** and the **UNIT Electronics DevLab ecosystem**, the p
 | MicroPython | Zigbee / Thread | UART |
 | ESP-IDF | Matter | MQTT |
 
+</td></tr></table>
+
 ## Highlights
+
+<table align="center"><tr><td>
 
 | Feature | Description |
 | :---: | :---: |
@@ -42,15 +48,17 @@ Powered by the **ESP32-C6** and the **UNIT Electronics DevLab ecosystem**, the p
 | OLED interface | Integrated visual feedback |
 | QWIIC ecosystem | Simplified wiring |
 
+</td></tr></table>
+
 ## Gallery
 
 <div align="center">
 
 <table>
 <tr>
-<td align="center"><img src="./assets/Views/Isometric.png" alt="Isometric" width="260"></td>
-<td align="center"><img src="./assets/Views/Front.png" alt="Front" width="260"></td>
-<td align="center"><img src="./assets/Views/Top.png" alt="Top" width="260"></td>
+<td align="center"><img src="./assets/Views/Isometric.png" alt="Isometric" height="200"></td>
+<td align="center"><img src="./assets/Views/Front.png" alt="Front" height="200"></td>
+<td align="center"><img src="./assets/Views/Top.png" alt="Top" height="200"></td>
 </tr>
 <tr>
 <td align="center"><b>Isometric</b></td>
@@ -63,12 +71,16 @@ Powered by the **ESP32-C6** and the **UNIT Electronics DevLab ecosystem**, the p
 
 ## Table of Contents
 
+<table align="center"><tr><td>
+
 | # | Page | Description |
 | :---: | :--- | :--- |
 | 1 | [Getting Started](1.-Getting-Started) | Overview, features, build time and prerequisites |
 | 2 | [Components](2.-Components) | Bill of materials, mechanical and 3D printed parts |
 | 3 | [How to Build It](3.-How-to-Build-It) | Printing settings and step-by-step assembly |
 | 4 | Recommendations | Best practices and troubleshooting |
+
+</td></tr></table>
 
 ---
 
